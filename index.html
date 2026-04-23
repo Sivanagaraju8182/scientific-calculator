@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pro Calculator Max</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="top-controls">
+  <button onclick="toggleTheme()">Theme</button>
+  <button onclick="startVoice()">Voice</button>
+  <button onclick="showGraph()">Graph</button>
+  <button onclick="solveAI()">AI</button>
+</div>
+
+<div class="app">
+
+  <!-- LEFT: Calculator -->
+  <div class="calculator">
+
+    <input type="text" id="display" placeholder="Enter expression..." />
+
+    <div class="buttons">
+      <button onclick="clearDisplay()">C</button>
+      <button onclick="deleteLast()">DEL</button>
+      <button onclick="append('(')">(</button>
+      <button onclick="append(')')">)</button>
+
+      <button onclick="append('7')">7</button>
+      <button onclick="append('8')">8</button>
+      <button onclick="append('9')">9</button>
+      <button onclick="append('/')">÷</button>
+
+      <button onclick="append('4')">4</button>
+      <button onclick="append('5')">5</button>
+      <button onclick="append('6')">6</button>
+      <button onclick="append('*')">×</button>
+
+      <button onclick="append('1')">1</button>
+      <button onclick="append('2')">2</button>
+      <button onclick="append('3')">3</button>
+      <button onclick="append('-')">−</button>
+
+      <button onclick="append('0')">0</button>
+      <button onclick="append('.')">.</button>
+      <button onclick="calculate()">=</button>
+      <button onclick="append('+')">+</button>
+    </div>
+
+    <div class="scientific">
+      <button onclick="applyFunc('sin')">sin</button>
+      <button onclick="applyFunc('cos')">cos</button>
+      <button onclick="applyFunc('tan')">tan</button>
+      <button onclick="applyFunc('sqrt')">√</button>
+      <button onclick="applyFunc('log')">log</button>
+
+      <button onclick="square()">x²</button>
+      <button onclick="append('**')">xʸ</button>
+      <button onclick="factorial()">x!</button>
+      <button onclick="append(Math.PI)">π</button>
+      <button onclick="append(Math.E)">e</button>
+    </div>
+
+    <div class="memory">
+      <button onclick="memoryAdd()">M+</button>
+      <button onclick="memorySub()">M-</button>
+      <button onclick="memoryRecall()">MR</button>
+      <button onclick="memoryClear()">MC</button>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Side Panel -->
+  <div class="side-panel">
+
+    <div class="history">
+      <h4>History</h4>
+      <ul id="history"></ul>
+    </div>
+
+    <canvas id="chart"></canvas>
+
+    <div id="ai-output"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

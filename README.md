@@ -21,4 +21,4 @@ A responsive scientific calculator built using HTML, CSS, and JavaScript.
 - State management
 
 ## 🌐 Live Demo
-(Add your Vercel link here)
+https://scientific-calculator-one-flame.vercel.app/
